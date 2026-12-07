@@ -38,7 +38,7 @@
 <meta property="og:description" content="Scansiona gli scontrini, organizza la cucina, prepara piatti con quello che hai e risparmia." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://rispy.app/it" />
-<meta property="og:image" content="https://rispy.app/img/og-it.jpg" />
+<meta property="og:image" content="https://rispy.app/img/og-it.jpg?v=2" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" type="image/png" href="/rispy-logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -404,6 +404,21 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
   .rv{opacity:1;transform:none}
 }
+/* meniu limbi: steaguri rotunde, doua coloane */
+.lang-btn .flag-b{width:18px;height:18px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1.5px rgba(255,255,255,.22)}
+.lang-btn{gap:7px;padding-left:9px}
+.lang-menu{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(12,auto);grid-auto-flow:column;gap:2px;width:380px;min-width:0;padding:8px;max-height:min(82vh,560px)}
+.lang-menu a{display:flex;align-items:center;gap:10px;padding:7px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lang-menu .flag{flex:none;width:22px;height:22px;border-radius:50%;object-fit:cover;
+  box-shadow:0 0 0 1.5px rgba(255,255,255,.16),0 3px 8px -2px rgba(0,0,0,.6);transition:transform .2s}
+.lang-menu a:hover .flag{transform:scale(1.12)}
+.lang-menu a.active{background:linear-gradient(135deg,rgba(75,155,255,.2),rgba(124,92,255,.2));box-shadow:inset 0 0 0 1px rgba(120,160,255,.35)}
+.lang-menu a.active .flag{box-shadow:0 0 0 2px #7fb2ff}
+@media(max-width:960px){.nband-shot{justify-content:center}.nband-shot img{width:min(100%,420px)}}
+@media(max-width:600px){.nband-shot img{width:min(100%,330px)}
+  .lang{position:static}
+  .lang-menu{left:12px;right:12px;width:auto;top:calc(100% + 2px);max-height:min(72vh,560px)}
+  .lang-menu a{font-size:13.5px;padding:8px 8px;gap:8px}}
 </style>
 </head>
 <body>
@@ -419,8 +434,8 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
       <a href="#functii">Perché Rispy</a>
       <a href="#planuri">Piani</a>
       <div class="lang">
-        <button class="lang-btn" aria-haspopup="true" aria-expanded="false">IT<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
-        <div class="lang-menu"><a href="/" hreflang="ro" onclick="document.cookie='fridgy-lang=ro;path=/;max-age=31536000;samesite=lax;secure'">Rumeno</a><a href="/en" hreflang="en" onclick="document.cookie='fridgy-lang=en;path=/;max-age=31536000;samesite=lax;secure'">Inglese</a><a href="/es" hreflang="es" onclick="document.cookie='fridgy-lang=es;path=/;max-age=31536000;samesite=lax;secure'">Spagnolo</a><a href="/fr" hreflang="fr" onclick="document.cookie='fridgy-lang=fr;path=/;max-age=31536000;samesite=lax;secure'">Francese</a><a href="/de" hreflang="de" onclick="document.cookie='fridgy-lang=de;path=/;max-age=31536000;samesite=lax;secure'">Tedesco</a><a href="/it" hreflang="it" class="active" onclick="document.cookie='fridgy-lang=it;path=/;max-age=31536000;samesite=lax;secure'">Italiano</a><a href="/pt" hreflang="pt" onclick="document.cookie='fridgy-lang=pt;path=/;max-age=31536000;samesite=lax;secure'">Portoghese</a><a href="/nl" hreflang="nl" onclick="document.cookie='fridgy-lang=nl;path=/;max-age=31536000;samesite=lax;secure'">Olandese</a><a href="/pl" hreflang="pl" onclick="document.cookie='fridgy-lang=pl;path=/;max-age=31536000;samesite=lax;secure'">Polacco</a><a href="/cs" hreflang="cs" onclick="document.cookie='fridgy-lang=cs;path=/;max-age=31536000;samesite=lax;secure'">Ceco</a><a href="/sk" hreflang="sk" onclick="document.cookie='fridgy-lang=sk;path=/;max-age=31536000;samesite=lax;secure'">Slovacco</a><a href="/hu" hreflang="hu" onclick="document.cookie='fridgy-lang=hu;path=/;max-age=31536000;samesite=lax;secure'">Ungherese</a><a href="/sv" hreflang="sv" onclick="document.cookie='fridgy-lang=sv;path=/;max-age=31536000;samesite=lax;secure'">Svedese</a><a href="/da" hreflang="da" onclick="document.cookie='fridgy-lang=da;path=/;max-age=31536000;samesite=lax;secure'">Danese</a><a href="/fi" hreflang="fi" onclick="document.cookie='fridgy-lang=fi;path=/;max-age=31536000;samesite=lax;secure'">Finlandese</a><a href="/et" hreflang="et" onclick="document.cookie='fridgy-lang=et;path=/;max-age=31536000;samesite=lax;secure'">Estone</a><a href="/lv" hreflang="lv" onclick="document.cookie='fridgy-lang=lv;path=/;max-age=31536000;samesite=lax;secure'">Lettone</a><a href="/lt" hreflang="lt" onclick="document.cookie='fridgy-lang=lt;path=/;max-age=31536000;samesite=lax;secure'">Lituano</a><a href="/el" hreflang="el" onclick="document.cookie='fridgy-lang=el;path=/;max-age=31536000;samesite=lax;secure'">Greco</a><a href="/bg" hreflang="bg" onclick="document.cookie='fridgy-lang=bg;path=/;max-age=31536000;samesite=lax;secure'">Bulgaro</a><a href="/hr" hreflang="hr" onclick="document.cookie='fridgy-lang=hr;path=/;max-age=31536000;samesite=lax;secure'">Croato</a><a href="/sl" hreflang="sl" onclick="document.cookie='fridgy-lang=sl;path=/;max-age=31536000;samesite=lax;secure'">Sloveno</a><a href="/ga" hreflang="ga" onclick="document.cookie='fridgy-lang=ga;path=/;max-age=31536000;samesite=lax;secure'">Irlandese</a><a href="/mt" hreflang="mt" onclick="document.cookie='fridgy-lang=mt;path=/;max-age=31536000;samesite=lax;secure'">Maltese</a></div>
+        <button class="lang-btn" aria-haspopup="true" aria-expanded="false"><img class="flag-b" src="/img/flags/it.webp" alt="" width="20" height="20" />IT<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="lang-menu"><a href="/bg" hreflang="bg" onclick="document.cookie='fridgy-lang=bg;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/bg.webp" alt="" width="20" height="20" />Bulgaro</a><a href="/cs" hreflang="cs" onclick="document.cookie='fridgy-lang=cs;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/cz.webp" alt="" width="20" height="20" />Ceco</a><a href="/hr" hreflang="hr" onclick="document.cookie='fridgy-lang=hr;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/hr.webp" alt="" width="20" height="20" />Croato</a><a href="/da" hreflang="da" onclick="document.cookie='fridgy-lang=da;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/dk.webp" alt="" width="20" height="20" />Danese</a><a href="/et" hreflang="et" onclick="document.cookie='fridgy-lang=et;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/ee.webp" alt="" width="20" height="20" />Estone</a><a href="/fi" hreflang="fi" onclick="document.cookie='fridgy-lang=fi;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/fi.webp" alt="" width="20" height="20" />Finlandese</a><a href="/fr" hreflang="fr" onclick="document.cookie='fridgy-lang=fr;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/fr.webp" alt="" width="20" height="20" />Francese</a><a href="/el" hreflang="el" onclick="document.cookie='fridgy-lang=el;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/gr.webp" alt="" width="20" height="20" />Greco</a><a href="/en" hreflang="en" onclick="document.cookie='fridgy-lang=en;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/gb.webp" alt="" width="20" height="20" />Inglese</a><a href="/ga" hreflang="ga" onclick="document.cookie='fridgy-lang=ga;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/ie.webp" alt="" width="20" height="20" />Irlandese</a><a href="/it" hreflang="it" class="active" onclick="document.cookie='fridgy-lang=it;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/it.webp" alt="" width="20" height="20" />Italiano</a><a href="/lv" hreflang="lv" onclick="document.cookie='fridgy-lang=lv;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/lv.webp" alt="" width="20" height="20" />Lettone</a><a href="/lt" hreflang="lt" onclick="document.cookie='fridgy-lang=lt;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/lt.webp" alt="" width="20" height="20" />Lituano</a><a href="/mt" hreflang="mt" onclick="document.cookie='fridgy-lang=mt;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/mt.webp" alt="" width="20" height="20" />Maltese</a><a href="/nl" hreflang="nl" onclick="document.cookie='fridgy-lang=nl;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/nl.webp" alt="" width="20" height="20" />Olandese</a><a href="/pl" hreflang="pl" onclick="document.cookie='fridgy-lang=pl;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/pl.webp" alt="" width="20" height="20" />Polacco</a><a href="/pt" hreflang="pt" onclick="document.cookie='fridgy-lang=pt;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/pt.webp" alt="" width="20" height="20" />Portoghese</a><a href="/" hreflang="ro" onclick="document.cookie='fridgy-lang=ro;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/ro.webp" alt="" width="20" height="20" />Rumeno</a><a href="/sk" hreflang="sk" onclick="document.cookie='fridgy-lang=sk;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/sk.webp" alt="" width="20" height="20" />Slovacco</a><a href="/sl" hreflang="sl" onclick="document.cookie='fridgy-lang=sl;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/si.webp" alt="" width="20" height="20" />Sloveno</a><a href="/es" hreflang="es" onclick="document.cookie='fridgy-lang=es;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/es.webp" alt="" width="20" height="20" />Spagnolo</a><a href="/sv" hreflang="sv" onclick="document.cookie='fridgy-lang=sv;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/se.webp" alt="" width="20" height="20" />Svedese</a><a href="/de" hreflang="de" onclick="document.cookie='fridgy-lang=de;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/de.webp" alt="" width="20" height="20" />Tedesco</a><a href="/hu" hreflang="hu" onclick="document.cookie='fridgy-lang=hu;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/hu.webp" alt="" width="20" height="20" />Ungherese</a></div>
       </div>
       <a href="#download" class="nav-cta">Scarica gratis</a>
     </div>
@@ -439,7 +454,7 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
         <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.madreamircea.fridgy" target="_blank" rel="noopener" aria-label="Google Play"><svg viewBox="0 0 512 512" fill="currentColor" aria-hidden="true"><path d="M99 26 309 236 99 446a30 30 0 0 1-14-25V51c0-10 5-19 14-25z"/><path d="M340 205 387 232c25 14 25 50 0 64l-47 27-58-59 58-59z" opacity=".85"/><path d="M99 26c8-5 18-5 27 0l209 119-53 54L99 26z" opacity=".7"/><path d="M99 446 282 263l53 54-209 119c-9 5-19 5-27 0z" opacity=".55"/></svg><span><small>Disponibile su</small><b>Google Play</b></span></a>
       </div>
       </div>
-      <div class="hero-visual rv"><img src="/img/it/scan.webp" alt="Rispy" fetchpriority="high" decoding="async" /></div>
+      <div class="hero-visual rv"><img src="/img/it/scan.webp?v=4" alt="Rispy" fetchpriority="high" decoding="async" /></div>
     </div>
   </div>
 </section>
@@ -467,19 +482,19 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
         <div class="step-n">1</div>
         <h3>Scansiona lo scontrino</h3>
         <p>Scatta una foto dello scontrino. I prodotti vengono aggiunti in automatico, con una data di scadenza stimata che puoi modificare.</p>
-        <div class="stepc-media"><img src="/img/it/scan.webp" alt="" loading="lazy" decoding="async" /></div>
+        <div class="stepc-media"><img src="/img/it/scan.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
       </article>
       <article class="stepc rv">
         <div class="step-n">2</div>
         <h3>Tieni d’occhio la cucina</h3>
         <p>Tutta la cucina in un’unica schermata. Cerca, filtra e scopri subito cosa è scaduto e cosa va consumato a breve.</p>
-        <div class="stepc-media"><img src="/img/it/fridge.webp?v=3" alt="" loading="lazy" decoding="async" /></div>
+        <div class="stepc-media"><img src="/img/it/fridge.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
       </article>
       <article class="stepc rv">
         <div class="step-n">3</div>
         <h3>Cucina con quello che hai</h3>
         <p>Non ti aiutiamo solo a tenere d’occhio la cucina: ti diamo anche la soluzione, con ricette semplici e gustose a base di ciò che sta per scadere. Con Premium ricevi nuove ricette ogni mattina.</p>
-        <div class="stepc-media"><img src="/img/it/recipes.webp?v=3" alt="" loading="lazy" decoding="async" /></div>
+        <div class="stepc-media"><img src="/img/it/recipes.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
       </article>
     </div>
     <div class="nband rv">
@@ -490,7 +505,7 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
           <p>Notifiche al momento giusto, così sai sempre cosa sta per scadere. Con Premium ricevi ogni mattina anche le ricette del giorno.</p>
         </div>
       </div>
-      <div class="nband-shot"><img src="/img/it/notify.webp" alt="" loading="lazy" decoding="async" /></div>
+      <div class="nband-shot"><img src="/img/it/notify.webp?v=3" alt="" loading="lazy" decoding="async" /></div>
     </div>
   </div>
 </section>
@@ -509,7 +524,7 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
         </ul>
         <p class="fam-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>La lista è inclusa anche nel piano gratuito.</span></p>
       </div>
-      <div class="fam-shot rv"><img src="/img/it/shopping.webp?v=3" alt="" loading="lazy" decoding="async" /></div>
+      <div class="fam-shot rv"><img src="/img/it/shopping.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
     </div>
   </div>
 </section>
@@ -536,7 +551,7 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
         <h3>Cronologia acquisti</h3>
         <p>Tutto ciò che compri finisce qui, sia che tu scansioni lo scontrino, sia che aggiunga i prodotti a mano. Vedi esattamente come hai speso i tuoi soldi, giorno per giorno.</p>
       </div>
-      <div class="cell-media m-phone"><img src="/img/it/history.webp" alt="" loading="lazy" decoding="async" /></div>
+      <div class="cell-media m-phone"><img src="/img/it/history.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
     </article></div>
     </div>
   </div>
@@ -555,21 +570,21 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
         <h3>Scopri quanto hai risparmiato</h3>
         <p>Percentuale di cibo salvato e soldi recuperati, mese dopo mese.</p>
       </div>
-      <div class="cell-media m-big"><img src="/img/it/profile.webp?v=3" alt="" loading="lazy" decoding="async" /></div>
+      <div class="cell-media m-big"><img src="/img/it/profile.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
     </article></div>
       <div class="rv span-6"><article class="cell">
       <div class="cell-body">
         <h3>Guarda come cambiano le tue abitudini</h3>
         <p>Mese dopo mese compri le stesse cose, ma ne butti sempre meno.</p>
       </div>
-      <div class="cell-media m-tilt"><img src="/img/it/habits.webp" alt="" loading="lazy" decoding="async" /></div>
+      <div class="cell-media m-tilt"><img src="/img/it/habits.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
     </article></div>
       <div class="rv span-6"><article class="cell">
       <div class="cell-body">
         <h3>Scopri dove sprechi</h3>
         <p>Le categorie che richiedono più attenzione.</p>
       </div>
-      <div class="cell-media m-tilt"><img src="/img/it/waste.webp" alt="" loading="lazy" decoding="async" /></div>
+      <div class="cell-media m-tilt"><img src="/img/it/waste.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
     </article></div>
     </div>
   </div>
@@ -590,7 +605,7 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
         </ul>
         <p class="fam-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Il piano gratuito include una cucina, da condividere con chi vuoi.</span></p>
       </div>
-      <div class="fam-shot rv"><img src="/img/it/family.webp?v=3" alt="" loading="lazy" decoding="async" /></div>
+      <div class="fam-shot rv"><img src="/img/it/family.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
     </div>
   </div>
 </section>

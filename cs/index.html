@@ -38,7 +38,7 @@
 <meta property="og:description" content="Naskenuj účtenky, udělej si pořádek v kuchyni, vař z toho, co máš doma, a ušetři." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://rispy.app/cs" />
-<meta property="og:image" content="https://rispy.app/img/og-cs.jpg" />
+<meta property="og:image" content="https://rispy.app/img/og-cs.jpg?v=2" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" type="image/png" href="/rispy-logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -404,6 +404,21 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
   .rv{opacity:1;transform:none}
 }
+/* meniu limbi: steaguri rotunde, doua coloane */
+.lang-btn .flag-b{width:18px;height:18px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1.5px rgba(255,255,255,.22)}
+.lang-btn{gap:7px;padding-left:9px}
+.lang-menu{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(12,auto);grid-auto-flow:column;gap:2px;width:380px;min-width:0;padding:8px;max-height:min(82vh,560px)}
+.lang-menu a{display:flex;align-items:center;gap:10px;padding:7px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lang-menu .flag{flex:none;width:22px;height:22px;border-radius:50%;object-fit:cover;
+  box-shadow:0 0 0 1.5px rgba(255,255,255,.16),0 3px 8px -2px rgba(0,0,0,.6);transition:transform .2s}
+.lang-menu a:hover .flag{transform:scale(1.12)}
+.lang-menu a.active{background:linear-gradient(135deg,rgba(75,155,255,.2),rgba(124,92,255,.2));box-shadow:inset 0 0 0 1px rgba(120,160,255,.35)}
+.lang-menu a.active .flag{box-shadow:0 0 0 2px #7fb2ff}
+@media(max-width:960px){.nband-shot{justify-content:center}.nband-shot img{width:min(100%,420px)}}
+@media(max-width:600px){.nband-shot img{width:min(100%,330px)}
+  .lang{position:static}
+  .lang-menu{left:12px;right:12px;width:auto;top:calc(100% + 2px);max-height:min(72vh,560px)}
+  .lang-menu a{font-size:13.5px;padding:8px 8px;gap:8px}}
 </style>
 </head>
 <body>
@@ -419,8 +434,8 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
       <a href="#functii">Proč Rispy</a>
       <a href="#planuri">Ceník</a>
       <div class="lang">
-        <button class="lang-btn" aria-haspopup="true" aria-expanded="false">CS<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
-        <div class="lang-menu"><a href="/" hreflang="ro" onclick="document.cookie='fridgy-lang=ro;path=/;max-age=31536000;samesite=lax;secure'">Rumunština</a><a href="/en" hreflang="en" onclick="document.cookie='fridgy-lang=en;path=/;max-age=31536000;samesite=lax;secure'">Angličtina</a><a href="/es" hreflang="es" onclick="document.cookie='fridgy-lang=es;path=/;max-age=31536000;samesite=lax;secure'">Španělština</a><a href="/fr" hreflang="fr" onclick="document.cookie='fridgy-lang=fr;path=/;max-age=31536000;samesite=lax;secure'">Francouzština</a><a href="/de" hreflang="de" onclick="document.cookie='fridgy-lang=de;path=/;max-age=31536000;samesite=lax;secure'">Němčina</a><a href="/it" hreflang="it" onclick="document.cookie='fridgy-lang=it;path=/;max-age=31536000;samesite=lax;secure'">Italština</a><a href="/pt" hreflang="pt" onclick="document.cookie='fridgy-lang=pt;path=/;max-age=31536000;samesite=lax;secure'">Portugalština</a><a href="/nl" hreflang="nl" onclick="document.cookie='fridgy-lang=nl;path=/;max-age=31536000;samesite=lax;secure'">Nizozemština</a><a href="/pl" hreflang="pl" onclick="document.cookie='fridgy-lang=pl;path=/;max-age=31536000;samesite=lax;secure'">Polština</a><a href="/cs" hreflang="cs" class="active" onclick="document.cookie='fridgy-lang=cs;path=/;max-age=31536000;samesite=lax;secure'">Čeština</a><a href="/sk" hreflang="sk" onclick="document.cookie='fridgy-lang=sk;path=/;max-age=31536000;samesite=lax;secure'">Slovenština</a><a href="/hu" hreflang="hu" onclick="document.cookie='fridgy-lang=hu;path=/;max-age=31536000;samesite=lax;secure'">Maďarština</a><a href="/sv" hreflang="sv" onclick="document.cookie='fridgy-lang=sv;path=/;max-age=31536000;samesite=lax;secure'">Švédština</a><a href="/da" hreflang="da" onclick="document.cookie='fridgy-lang=da;path=/;max-age=31536000;samesite=lax;secure'">Dánština</a><a href="/fi" hreflang="fi" onclick="document.cookie='fridgy-lang=fi;path=/;max-age=31536000;samesite=lax;secure'">Finština</a><a href="/et" hreflang="et" onclick="document.cookie='fridgy-lang=et;path=/;max-age=31536000;samesite=lax;secure'">Estonština</a><a href="/lv" hreflang="lv" onclick="document.cookie='fridgy-lang=lv;path=/;max-age=31536000;samesite=lax;secure'">Lotyština</a><a href="/lt" hreflang="lt" onclick="document.cookie='fridgy-lang=lt;path=/;max-age=31536000;samesite=lax;secure'">Litevština</a><a href="/el" hreflang="el" onclick="document.cookie='fridgy-lang=el;path=/;max-age=31536000;samesite=lax;secure'">Řečtina</a><a href="/bg" hreflang="bg" onclick="document.cookie='fridgy-lang=bg;path=/;max-age=31536000;samesite=lax;secure'">Bulharština</a><a href="/hr" hreflang="hr" onclick="document.cookie='fridgy-lang=hr;path=/;max-age=31536000;samesite=lax;secure'">Chorvatština</a><a href="/sl" hreflang="sl" onclick="document.cookie='fridgy-lang=sl;path=/;max-age=31536000;samesite=lax;secure'">Slovinština</a><a href="/ga" hreflang="ga" onclick="document.cookie='fridgy-lang=ga;path=/;max-age=31536000;samesite=lax;secure'">Irština</a><a href="/mt" hreflang="mt" onclick="document.cookie='fridgy-lang=mt;path=/;max-age=31536000;samesite=lax;secure'">Maltština</a></div>
+        <button class="lang-btn" aria-haspopup="true" aria-expanded="false"><img class="flag-b" src="/img/flags/cz.webp" alt="" width="20" height="20" />CS<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="lang-menu"><a href="/en" hreflang="en" onclick="document.cookie='fridgy-lang=en;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/gb.webp" alt="" width="20" height="20" />Angličtina</a><a href="/bg" hreflang="bg" onclick="document.cookie='fridgy-lang=bg;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/bg.webp" alt="" width="20" height="20" />Bulharština</a><a href="/cs" hreflang="cs" class="active" onclick="document.cookie='fridgy-lang=cs;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/cz.webp" alt="" width="20" height="20" />Čeština</a><a href="/da" hreflang="da" onclick="document.cookie='fridgy-lang=da;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/dk.webp" alt="" width="20" height="20" />Dánština</a><a href="/et" hreflang="et" onclick="document.cookie='fridgy-lang=et;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/ee.webp" alt="" width="20" height="20" />Estonština</a><a href="/fi" hreflang="fi" onclick="document.cookie='fridgy-lang=fi;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/fi.webp" alt="" width="20" height="20" />Finština</a><a href="/fr" hreflang="fr" onclick="document.cookie='fridgy-lang=fr;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/fr.webp" alt="" width="20" height="20" />Francouzština</a><a href="/hr" hreflang="hr" onclick="document.cookie='fridgy-lang=hr;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/hr.webp" alt="" width="20" height="20" />Chorvatština</a><a href="/ga" hreflang="ga" onclick="document.cookie='fridgy-lang=ga;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/ie.webp" alt="" width="20" height="20" />Irština</a><a href="/it" hreflang="it" onclick="document.cookie='fridgy-lang=it;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/it.webp" alt="" width="20" height="20" />Italština</a><a href="/lt" hreflang="lt" onclick="document.cookie='fridgy-lang=lt;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/lt.webp" alt="" width="20" height="20" />Litevština</a><a href="/lv" hreflang="lv" onclick="document.cookie='fridgy-lang=lv;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/lv.webp" alt="" width="20" height="20" />Lotyština</a><a href="/hu" hreflang="hu" onclick="document.cookie='fridgy-lang=hu;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/hu.webp" alt="" width="20" height="20" />Maďarština</a><a href="/mt" hreflang="mt" onclick="document.cookie='fridgy-lang=mt;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/mt.webp" alt="" width="20" height="20" />Maltština</a><a href="/de" hreflang="de" onclick="document.cookie='fridgy-lang=de;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/de.webp" alt="" width="20" height="20" />Němčina</a><a href="/nl" hreflang="nl" onclick="document.cookie='fridgy-lang=nl;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/nl.webp" alt="" width="20" height="20" />Nizozemština</a><a href="/pl" hreflang="pl" onclick="document.cookie='fridgy-lang=pl;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/pl.webp" alt="" width="20" height="20" />Polština</a><a href="/pt" hreflang="pt" onclick="document.cookie='fridgy-lang=pt;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/pt.webp" alt="" width="20" height="20" />Portugalština</a><a href="/" hreflang="ro" onclick="document.cookie='fridgy-lang=ro;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/ro.webp" alt="" width="20" height="20" />Rumunština</a><a href="/el" hreflang="el" onclick="document.cookie='fridgy-lang=el;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/gr.webp" alt="" width="20" height="20" />Řečtina</a><a href="/sk" hreflang="sk" onclick="document.cookie='fridgy-lang=sk;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/sk.webp" alt="" width="20" height="20" />Slovenština</a><a href="/sl" hreflang="sl" onclick="document.cookie='fridgy-lang=sl;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/si.webp" alt="" width="20" height="20" />Slovinština</a><a href="/es" hreflang="es" onclick="document.cookie='fridgy-lang=es;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/es.webp" alt="" width="20" height="20" />Španělština</a><a href="/sv" hreflang="sv" onclick="document.cookie='fridgy-lang=sv;path=/;max-age=31536000;samesite=lax;secure'"><img class="flag" src="/img/flags/se.webp" alt="" width="20" height="20" />Švédština</a></div>
       </div>
       <a href="#download" class="nav-cta">Stáhnout zdarma</a>
     </div>
@@ -439,7 +454,7 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
         <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.madreamircea.fridgy" target="_blank" rel="noopener" aria-label="Google Play"><svg viewBox="0 0 512 512" fill="currentColor" aria-hidden="true"><path d="M99 26 309 236 99 446a30 30 0 0 1-14-25V51c0-10 5-19 14-25z"/><path d="M340 205 387 232c25 14 25 50 0 64l-47 27-58-59 58-59z" opacity=".85"/><path d="M99 26c8-5 18-5 27 0l209 119-53 54L99 26z" opacity=".7"/><path d="M99 446 282 263l53 54-209 119c-9 5-19 5-27 0z" opacity=".55"/></svg><span><small>Nyní na</small><b>Google Play</b></span></a>
       </div>
       </div>
-      <div class="hero-visual rv"><img src="/img/cs/scan.webp" alt="Rispy" fetchpriority="high" decoding="async" /></div>
+      <div class="hero-visual rv"><img src="/img/cs/scan.webp?v=4" alt="Rispy" fetchpriority="high" decoding="async" /></div>
     </div>
   </div>
 </section>
@@ -467,19 +482,19 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
         <div class="step-n">1</div>
         <h3>Naskenuj účtenku</h3>
         <p>Vyfoť účtenku. Produkty se přidají automaticky, a to i s odhadovaným datem spotřeby, které můžeš upravit.</p>
-        <div class="stepc-media"><img src="/img/cs/scan.webp" alt="" loading="lazy" decoding="async" /></div>
+        <div class="stepc-media"><img src="/img/cs/scan.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
       </article>
       <article class="stepc rv">
         <div class="step-n">2</div>
         <h3>Měj přehled o kuchyni</h3>
         <p>Celá kuchyně na jedné obrazovce. Vyhledávej, filtruj a na první pohled uvidíš, co už prošlo a co je potřeba brzy sníst.</p>
-        <div class="stepc-media"><img src="/img/cs/fridge.webp?v=3" alt="" loading="lazy" decoding="async" /></div>
+        <div class="stepc-media"><img src="/img/cs/fridge.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
       </article>
       <article class="stepc rv">
         <div class="step-n">3</div>
         <h3>Vař z toho, co máš</h3>
         <p>Nepomáháme ti jen hlídat kuchyni, rovnou ti nabídneme i řešení: jednoduché a chutné recepty z potravin, kterým končí trvanlivost. S Premium dostaneš každé ráno nové recepty.</p>
-        <div class="stepc-media"><img src="/img/cs/recipes.webp?v=3" alt="" loading="lazy" decoding="async" /></div>
+        <div class="stepc-media"><img src="/img/cs/recipes.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
       </article>
     </div>
     <div class="nband rv">
@@ -490,7 +505,7 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
           <p>Oznámení přijde ve správnou chvíli, takže budeš vědět, čemu končí trvanlivost. S Premium ti navíc každé ráno pošleme recepty dne.</p>
         </div>
       </div>
-      <div class="nband-shot"><img src="/img/cs/notify.webp" alt="" loading="lazy" decoding="async" /></div>
+      <div class="nband-shot"><img src="/img/cs/notify.webp?v=3" alt="" loading="lazy" decoding="async" /></div>
     </div>
   </div>
 </section>
@@ -509,7 +524,7 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
         </ul>
         <p class="fam-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Seznam je k dispozici i ve verzi zdarma.</span></p>
       </div>
-      <div class="fam-shot rv"><img src="/img/cs/shopping.webp?v=3" alt="" loading="lazy" decoding="async" /></div>
+      <div class="fam-shot rv"><img src="/img/cs/shopping.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
     </div>
   </div>
 </section>
@@ -536,7 +551,7 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
         <h3>Historie nákupů</h3>
         <p>Všechno, co koupíš, najdeš tady – ať už naskenuješ účtenku, nebo nákup přidáš ručně. Den po dni uvidíš, za co přesně utrácíš.</p>
       </div>
-      <div class="cell-media m-phone"><img src="/img/cs/history.webp" alt="" loading="lazy" decoding="async" /></div>
+      <div class="cell-media m-phone"><img src="/img/cs/history.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
     </article></div>
     </div>
   </div>
@@ -555,21 +570,21 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
         <h3>Podívej se, kolik šetříš</h3>
         <p>Míra záchrany a ušetřené peníze měsíc po měsíci.</p>
       </div>
-      <div class="cell-media m-big"><img src="/img/cs/profile.webp?v=3" alt="" loading="lazy" decoding="async" /></div>
+      <div class="cell-media m-big"><img src="/img/cs/profile.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
     </article></div>
       <div class="rv span-6"><article class="cell">
       <div class="cell-body">
         <h3>Sleduj, jak se mění tvoje návyky</h3>
         <p>Nakupuješ pořád stejně, ale měsíc od měsíce vyhazuješ méně.</p>
       </div>
-      <div class="cell-media m-tilt"><img src="/img/cs/habits.webp" alt="" loading="lazy" decoding="async" /></div>
+      <div class="cell-media m-tilt"><img src="/img/cs/habits.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
     </article></div>
       <div class="rv span-6"><article class="cell">
       <div class="cell-body">
         <h3>Zjisti, kde plýtváš</h3>
         <p>Kategorie, které nejvíc potřebují tvou pozornost.</p>
       </div>
-      <div class="cell-media m-tilt"><img src="/img/cs/waste.webp" alt="" loading="lazy" decoding="async" /></div>
+      <div class="cell-media m-tilt"><img src="/img/cs/waste.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
     </article></div>
     </div>
   </div>
@@ -590,7 +605,7 @@ footer{padding:80px 0 34px;margin-top:90px;border-top:1px solid var(--line);colo
         </ul>
         <p class="fam-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Verze zdarma zahrnuje jednu kuchyni, kterou můžeš sdílet s kýmkoli.</span></p>
       </div>
-      <div class="fam-shot rv"><img src="/img/cs/family.webp?v=3" alt="" loading="lazy" decoding="async" /></div>
+      <div class="fam-shot rv"><img src="/img/cs/family.webp?v=4" alt="" loading="lazy" decoding="async" /></div>
     </div>
   </div>
 </section>

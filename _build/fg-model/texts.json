@@ -1,0 +1,986 @@
+{
+ "ro": {
+  "h1a": "Bonul de azi",
+  "h1b": "cina de mâine",
+  "sub": "Pozezi bonul, iar Rispy are grijă de toată bucătăria.",
+  "pills": [
+   "Ce expiră",
+   "Ce gătești",
+   "Ce cumperi",
+   "Cât cheltui"
+  ],
+  "receipt_title": "BON FISCAL",
+  "items": [
+   [
+    "LAPTE 1,5%",
+    7.49
+   ],
+   [
+    "PIEPT DE PUI",
+    25.39
+   ],
+   [
+    "CARTOFI 2KG",
+    9.5
+   ],
+   [
+    "IAURT PROT.",
+    8.1
+   ],
+   [
+    "LĂMÂI",
+    5.2
+   ],
+   [
+    "PÂINE",
+    4.99
+   ]
+  ],
+  "total_label": "TOTAL",
+  "currency": "lei",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "en": {
+  "h1a": "Today's receipt",
+  "h1b": "tomorrow's dinner",
+  "sub": "Snap your receipt. Rispy looks after your whole kitchen.",
+  "pills": [
+   "What expires",
+   "What to cook",
+   "What to buy",
+   "What you spend"
+  ],
+  "receipt_title": "RECEIPT",
+  "items": [
+   [
+    "MILK 2%",
+    3.49
+   ],
+   [
+    "CHKN BREAST",
+    6.99
+   ],
+   [
+    "POTATOES 5LB",
+    4.49
+   ],
+   [
+    "PROT YOGURT",
+    1.79
+   ],
+   [
+    "LEMONS",
+    2.49
+   ],
+   [
+    "BREAD",
+    4.29
+   ]
+  ],
+  "total_label": "TOTAL",
+  "currency": "$",
+  "price_fmt": "dec_dot_prefix"
+ },
+ "de": {
+  "h1a": "Heute der Bon",
+  "h1b": "morgen das Essen",
+  "sub": "Bon scannen und Rispy kümmert sich um deine ganze Küche.",
+  "pills": [
+   "Was abläuft",
+   "Was du kochst",
+   "Was fehlt",
+   "Was es kostet"
+  ],
+  "receipt_title": "KASSENBON",
+  "items": [
+   [
+    "H-MILCH 1,5%",
+    1.09
+   ],
+   [
+    "HÄHNCHENBRUST",
+    6.49
+   ],
+   [
+    "KARTOFF. 2KG",
+    2.99
+   ],
+   [
+    "PROT.JOGHURT",
+    1.29
+   ],
+   [
+    "ZITRONEN",
+    1.49
+   ],
+   [
+    "BROT",
+    3.29
+   ]
+  ],
+  "total_label": "SUMME",
+  "currency": "€",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "fr": {
+  "h1a": "Ticket du jour",
+  "h1b": "dîner de demain",
+  "sub": "Une photo du ticket et Rispy s'occupe de toute la cuisine.",
+  "pills": [
+   "Ce qui périme",
+   "Quoi cuisiner",
+   "Quoi acheter",
+   "Le budget"
+  ],
+  "receipt_title": "TICKET CAISSE",
+  "items": [
+   [
+    "LAIT DEMI-ECR",
+    1.15
+   ],
+   [
+    "BLANC POULET",
+    6.49
+   ],
+   [
+    "PDT 2KG",
+    2.99
+   ],
+   [
+    "YAOURT PROT.",
+    1.79
+   ],
+   [
+    "CITRONS",
+    1.89
+   ],
+   [
+    "PAIN",
+    3.49
+   ]
+  ],
+  "total_label": "TOTAL",
+  "currency": "€",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "hu": {
+  "h1a": "Mai blokk",
+  "h1b": "holnapi vacsora",
+  "sub": "Fotózd le a blokkot, a Rispy gondoskodik a konyhádról.",
+  "pills": [
+   "Mi jár le",
+   "Mit főzz",
+   "Mit vegyél",
+   "Mit költesz"
+  ],
+  "receipt_title": "NYUGTA",
+  "items": [
+   [
+    "TEJ 1,5%",
+    449
+   ],
+   [
+    "CSIRKEMELL",
+    2490
+   ],
+   [
+    "BURGONYA 2KG",
+    799
+   ],
+   [
+    "PROT. JOGHURT",
+    399
+   ],
+   [
+    "CITROM",
+    349
+   ],
+   [
+    "KENYÉR",
+    1199
+   ]
+  ],
+  "total_label": "ÖSSZESEN",
+  "currency": "Ft",
+  "price_fmt": "int_space_suffix"
+ },
+ "nl": {
+  "h1a": "Bon van vandaag",
+  "h1b": "eten van morgen",
+  "sub": "Scan je bon en Rispy regelt je hele keuken.",
+  "pills": [
+   "Wat verloopt",
+   "Wat je kookt",
+   "Wat je koopt",
+   "Wat het kost"
+  ],
+  "receipt_title": "KASSABON",
+  "items": [
+   [
+    "HALFV. MELK",
+    1.19
+   ],
+   [
+    "KIPFILET",
+    6.49
+   ],
+   [
+    "AARDAPP. 2KG",
+    2.99
+   ],
+   [
+    "PROT. YOGHURT",
+    1.49
+   ],
+   [
+    "CITROENEN",
+    1.59
+   ],
+   [
+    "BROOD",
+    3.09
+   ]
+  ],
+  "total_label": "TOTAAL",
+  "currency": "€",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "da": {
+  "h1a": "Bon i dag",
+  "h1b": "middag i morgen",
+  "sub": "Scan din bon, så holder Rispy styr på hele køkkenet.",
+  "pills": [
+   "Holdbarhed",
+   "Opskrifter",
+   "Indkøbsliste",
+   "Madbudget"
+  ],
+  "receipt_title": "KVITTERING",
+  "items": [
+   [
+    "LETMÆLK 1,5%",
+    12.95
+   ],
+   [
+    "KYLLINGEBRYST",
+    49.95
+   ],
+   [
+    "KARTOFLER 2KG",
+    19.95
+   ],
+   [
+    "PROT. YOGHURT",
+    14.95
+   ],
+   [
+    "CITRONER",
+    12.0
+   ],
+   [
+    "BRØD",
+    28.95
+   ]
+  ],
+  "total_label": "TOTAL",
+  "currency": "kr",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "sv": {
+  "h1a": "Kvittot i dag",
+  "h1b": "middagen i morgon",
+  "sub": "Fota kvittot så håller Rispy koll på hela köket.",
+  "pills": [
+   "Bäst före",
+   "Recept",
+   "Inköpslista",
+   "Matbudget"
+  ],
+  "receipt_title": "KVITTO",
+  "items": [
+   [
+    "MELLANMJÖLK",
+    14.95
+   ],
+   [
+    "KYCKLINGFILÉ",
+    69.95
+   ],
+   [
+    "POTATIS 2KG",
+    24.95
+   ],
+   [
+    "PROT.YOGHURT",
+    17.95
+   ],
+   [
+    "CITRONER",
+    14.95
+   ],
+   [
+    "BRÖD",
+    36.95
+   ]
+  ],
+  "total_label": "TOTALT",
+  "currency": "kr",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "es": {
+  "h1a": "El ticket de hoy",
+  "h1b": "la cena de mañana",
+  "sub": "Haz una foto al ticket y Rispy se ocupa de toda tu cocina.",
+  "pills": [
+   "Qué caduca",
+   "Qué cocinar",
+   "Qué comprar",
+   "Cuánto gastas"
+  ],
+  "receipt_title": "TICKET",
+  "items": [
+   [
+    "LECHE SEMI 1L",
+    0.95
+   ],
+   [
+    "PECHUGA POLLO",
+    5.89
+   ],
+   [
+    "PATATAS 2KG",
+    2.49
+   ],
+   [
+    "YOGUR PROT.",
+    1.35
+   ],
+   [
+    "LIMONES",
+    1.29
+   ],
+   [
+    "PAN",
+    2.79
+   ]
+  ],
+  "total_label": "TOTAL",
+  "currency": "€",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "it": {
+  "h1a": "Oggi lo scontrino",
+  "h1b": "domani la cena",
+  "sub": "Fotografa lo scontrino: a tutta la cucina ci pensa Rispy.",
+  "pills": [
+   "Cosa scade",
+   "Cosa cucinare",
+   "Cosa comprare",
+   "Quanto spendi"
+  ],
+  "receipt_title": "SCONTRINO",
+  "items": [
+   [
+    "LATTE P.S. 1L",
+    1.29
+   ],
+   [
+    "PETTO POLLO",
+    6.49
+   ],
+   [
+    "PATATE 2KG",
+    2.79
+   ],
+   [
+    "YOGURT PROT.",
+    1.49
+   ],
+   [
+    "LIMONI",
+    1.99
+   ],
+   [
+    "PANE",
+    3.39
+   ]
+  ],
+  "total_label": "TOTALE",
+  "currency": "€",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "pl": {
+  "h1a": "Dziś paragon",
+  "h1b": "jutro obiad",
+  "sub": "Zeskanuj paragon, a Rispy zadba o całą kuchnię.",
+  "pills": [
+   "Co zużyć",
+   "Co ugotować",
+   "Co kupić",
+   "Ile wydajesz"
+  ],
+  "receipt_title": "PARAGON",
+  "items": [
+   [
+    "MLEKO 1,5%",
+    3.49
+   ],
+   [
+    "PIERŚ KURCZ.",
+    19.99
+   ],
+   [
+    "ZIEMNIAKI 2KG",
+    5.99
+   ],
+   [
+    "JOGURT PROT.",
+    4.49
+   ],
+   [
+    "CYTRYNY",
+    3.99
+   ],
+   [
+    "CHLEB",
+    9.79
+   ]
+  ],
+  "total_label": "SUMA",
+  "currency": "zł",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "pt": {
+  "h1a": "O talão de hoje",
+  "h1b": "o jantar de amanhã",
+  "sub": "Fotografa o talão e o Rispy trata de toda a tua cozinha.",
+  "pills": [
+   "O que expira",
+   "O que cozinhar",
+   "O que comprar",
+   "Quanto gastas"
+  ],
+  "receipt_title": "TALÃO",
+  "items": [
+   [
+    "LEITE M/G 1L",
+    0.89
+   ],
+   [
+    "PEITO FRANGO",
+    5.89
+   ],
+   [
+    "BATATA 2KG",
+    2.29
+   ],
+   [
+    "IOG. PROTEÍNA",
+    1.19
+   ],
+   [
+    "LIMÕES",
+    1.49
+   ],
+   [
+    "PÃO",
+    2.79
+   ]
+  ],
+  "total_label": "TOTAL",
+  "currency": "€",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "cs": {
+  "h1a": "Dnešní účtenka",
+  "h1b": "zítřejší večeře",
+  "sub": "Vyfoť účtenku a Rispy se postará o celou tvou kuchyni.",
+  "pills": [
+   "Co spotřebovat",
+   "Co uvařit",
+   "Co koupit",
+   "Kolik utratíš"
+  ],
+  "receipt_title": "ÚČTENKA",
+  "items": [
+   [
+    "MLÉKO 1,5%",
+    24.9
+   ],
+   [
+    "KUŘECÍ PRSA",
+    149.9
+   ],
+   [
+    "BRAMBORY 2KG",
+    49.9
+   ],
+   [
+    "PROT. JOGURT",
+    27.9
+   ],
+   [
+    "CITRONY",
+    29.9
+   ],
+   [
+    "CHLÉB",
+    72.9
+   ]
+  ],
+  "total_label": "CELKEM",
+  "currency": "Kč",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "el": {
+  "h1a": "Σημερινή απόδειξη",
+  "h1b": "αυριανό δείπνο",
+  "sub": "Σκάναρε την απόδειξη και το Rispy φροντίζει όλη την κουζίνα.",
+  "pills": [
+   "Τι λήγει",
+   "Τι μαγειρεύεις",
+   "Τι ψωνίζεις",
+   "Τι ξοδεύεις"
+  ],
+  "receipt_title": "ΑΠΟΔΕΙΞΗ",
+  "items": [
+   [
+    "ΓΑΛΑ 1,5%",
+    1.45
+   ],
+   [
+    "ΣΤΗΘΟΣ ΚΟΤΟΠ.",
+    6.49
+   ],
+   [
+    "ΠΑΤΑΤΕΣ 2KG",
+    2.38
+   ],
+   [
+    "ΓΙΑΟΥΡ. ΠΡΩΤ.",
+    1.59
+   ],
+   [
+    "ΛΕΜΟΝΙΑ",
+    1.29
+   ],
+   [
+    "ΨΩΜΙ",
+    3.19
+   ]
+  ],
+  "total_label": "ΣΥΝΟΛΟ",
+  "currency": "€",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "fi": {
+  "h1a": "Päivän kuitti",
+  "h1b": "huomisen illallinen",
+  "sub": "Kuvaa kuitti, niin Rispy pitää huolta koko keittiöstäsi.",
+  "pills": [
+   "Mikä vanhenee",
+   "Mitä kokata",
+   "Mitä ostaa",
+   "Paljonko kuluu"
+  ],
+  "receipt_title": "KUITTI",
+  "items": [
+   [
+    "KEVYTMAITO 1L",
+    1.09
+   ],
+   [
+    "BROIL.RINTAF.",
+    7.49
+   ],
+   [
+    "PERUNA 2KG",
+    2.49
+   ],
+   [
+    "PROT.JOGURTTI",
+    1.39
+   ],
+   [
+    "SITRUUNA",
+    1.19
+   ],
+   [
+    "LEIPÄ",
+    3.59
+   ]
+  ],
+  "total_label": "YHTEENSÄ",
+  "currency": "€",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "sk": {
+  "h1a": "Dnešný bloček",
+  "h1b": "zajtrajšia večera",
+  "sub": "Odfoť bloček a Rispy sa postará o celú tvoju kuchyňu.",
+  "pills": [
+   "Čo spotrebovať",
+   "Čo uvariť",
+   "Čo kúpiť",
+   "Koľko minieš"
+  ],
+  "receipt_title": "BLOČEK",
+  "items": [
+   [
+    "MLIEKO 1,5%",
+    0.99
+   ],
+   [
+    "KURACIE PRSIA",
+    6.29
+   ],
+   [
+    "ZEMIAKY 2KG",
+    2.19
+   ],
+   [
+    "PROT. JOGURT",
+    1.19
+   ],
+   [
+    "CITRÓNY",
+    1.29
+   ],
+   [
+    "CHLIEB",
+    3.09
+   ]
+  ],
+  "total_label": "SPOLU",
+  "currency": "€",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "bg": {
+  "h1a": "Днешната бележка",
+  "h1b": "утрешната вечеря",
+  "sub": "Снимай бележката и Rispy се грижи за цялата ти кухня.",
+  "pills": [
+   "Какво изтича",
+   "Какво готвиш",
+   "Какво купуваш",
+   "Колко харчиш"
+  ],
+  "receipt_title": "ФИСКАЛЕН БОН",
+  "items": [
+   [
+    "МЛЯКО 1,5%",
+    1.69
+   ],
+   [
+    "ПИЛЕШКО ФИЛЕ",
+    5.89
+   ],
+   [
+    "КАРТОФИ 2КГ",
+    1.99
+   ],
+   [
+    "ПРОТ. ЙОГУРТ",
+    1.29
+   ],
+   [
+    "ЛИМОНИ",
+    1.49
+   ],
+   [
+    "ХЛЯБ",
+    2.59
+   ]
+  ],
+  "total_label": "ОБЩО",
+  "currency": "€",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "hr": {
+  "h1a": "Današnji račun",
+  "h1b": "sutrašnja večera",
+  "sub": "Slikaj račun, a Rispy brine o cijeloj tvojoj kuhinji.",
+  "pills": [
+   "Što istječe",
+   "Što kuhati",
+   "Što kupiti",
+   "Koliko trošiš"
+  ],
+  "receipt_title": "RAČUN",
+  "items": [
+   [
+    "MLIJEKO 1,5%",
+    1.09
+   ],
+   [
+    "PILEĆA PRSA",
+    6.29
+   ],
+   [
+    "KRUMPIR 2KG",
+    2.49
+   ],
+   [
+    "PROT. JOGURT",
+    1.39
+   ],
+   [
+    "LIMUN",
+    1.19
+   ],
+   [
+    "KRUH",
+    2.99
+   ]
+  ],
+  "total_label": "UKUPNO",
+  "currency": "€",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "sl": {
+  "h1a": "Današnji račun",
+  "h1b": "jutrišnja večerja",
+  "sub": "Slikaj račun, Rispy pa poskrbi za vso tvojo kuhinjo.",
+  "pills": [
+   "Kaj poteče",
+   "Kaj skuhati",
+   "Kaj kupiti",
+   "Koliko porabiš"
+  ],
+  "receipt_title": "RAČUN",
+  "items": [
+   [
+    "MLEKO 1,5%",
+    1.19
+   ],
+   [
+    "PIŠČ. PRSI",
+    6.49
+   ],
+   [
+    "KROMPIR 2KG",
+    2.59
+   ],
+   [
+    "PROT. JOGURT",
+    1.39
+   ],
+   [
+    "LIMONE",
+    1.29
+   ],
+   [
+    "KRUH",
+    3.19
+   ]
+  ],
+  "total_label": "SKUPAJ",
+  "currency": "€",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "lt": {
+  "h1a": "Šiandienos čekis",
+  "h1b": "rytojaus vakarienė",
+  "sub": "Nufotografuok čekį, o Rispy pasirūpins visa tavo virtuve.",
+  "pills": [
+   "Kas genda",
+   "Ką gaminti",
+   "Ką pirkti",
+   "Kiek išleidi"
+  ],
+  "receipt_title": "KASOS ČEKIS",
+  "items": [
+   [
+    "PIENAS 1,5%",
+    1.19
+   ],
+   [
+    "VIŠT. KRŪTIN.",
+    5.89
+   ],
+   [
+    "BULVĖS 2KG",
+    1.79
+   ],
+   [
+    "PROT.JOGURTAS",
+    1.29
+   ],
+   [
+    "CITRINOS",
+    1.19
+   ],
+   [
+    "DUONA",
+    2.89
+   ]
+  ],
+  "total_label": "IŠ VISO",
+  "currency": "€",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "lv": {
+  "h1a": "Šodien čeks",
+  "h1b": "rīt vakariņas",
+  "sub": "Nofotografē čeku, un Rispy parūpēsies par visu tavu virtuvi.",
+  "pills": [
+   "Kas bojājas",
+   "Ko gatavot",
+   "Ko pirkt",
+   "Cik tērē"
+  ],
+  "receipt_title": "ČEKS",
+  "items": [
+   [
+    "PIENS 1,5%",
+    1.19
+   ],
+   [
+    "VISTAS KRŪT.",
+    5.89
+   ],
+   [
+    "KARTUPEĻI 2KG",
+    1.89
+   ],
+   [
+    "PROT. JOGURTS",
+    1.29
+   ],
+   [
+    "CITRONI",
+    1.29
+   ],
+   [
+    "MAIZE",
+    3.09
+   ]
+  ],
+  "total_label": "KOPĀ",
+  "currency": "€",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "et": {
+  "h1a": "Tänane tšekk",
+  "h1b": "homne õhtusöök",
+  "sub": "Pildista tšekki ja Rispy hoolitseb kogu su köögi eest.",
+  "pills": [
+   "Mis aegub",
+   "Mida kokata",
+   "Mida osta",
+   "Palju kulub"
+  ],
+  "receipt_title": "OSTUTŠEKK",
+  "items": [
+   [
+    "PIIM 1,5%",
+    0.99
+   ],
+   [
+    "KANAFILEE",
+    6.49
+   ],
+   [
+    "KARTUL 2KG",
+    1.99
+   ],
+   [
+    "PROT. JOGURT",
+    1.29
+   ],
+   [
+    "SIDRUN",
+    1.09
+   ],
+   [
+    "LEIB",
+    3.19
+   ]
+  ],
+  "total_label": "KOKKU",
+  "currency": "€",
+  "price_fmt": "dec_comma_suffix"
+ },
+ "ga": {
+  "h1a": "Admháil inniu",
+  "h1b": "dinnéar amárach",
+  "sub": "Scan d'admháil agus tabharfaidh Rispy aire don chistin.",
+  "pills": [
+   "Dátaí éaga",
+   "Le cócaráil",
+   "Le ceannach",
+   "Do chaiteachas"
+  ],
+  "receipt_title": "ADMHÁIL",
+  "items": [
+   [
+    "BAINNE 1.5%",
+    1.35
+   ],
+   [
+    "BROLL. SICÍN",
+    6.99
+   ],
+   [
+    "PRÁTAÍ 2KG",
+    2.49
+   ],
+   [
+    "IÓGART PRÓT.",
+    1.49
+   ],
+   [
+    "LÍOMÓIDÍ",
+    1.19
+   ],
+   [
+    "ARÁN",
+    3.69
+   ]
+  ],
+  "total_label": "IOMLÁN",
+  "currency": "€",
+  "price_fmt": "dec_dot_prefix"
+ },
+ "mt": {
+  "h1a": "L-irċevuta tal-lum",
+  "h1b": "iċ-ċena ta' għada",
+  "sub": "Ħu ritratt tal-irċevuta u Rispy jieħu ħsieb il-kċina kollha.",
+  "pills": [
+   "X'jiskadi",
+   "X'issajjar",
+   "X'tixtri",
+   "Kemm tonfoq"
+  ],
+  "receipt_title": "IRĊEVUTA",
+  "items": [
+   [
+    "ĦALIB 1.5%",
+    1.05
+   ],
+   [
+    "SIDER TIĠIEĠ",
+    6.49
+   ],
+   [
+    "PATATA 2KG",
+    2.19
+   ],
+   [
+    "JOGURT PROT.",
+    1.45
+   ],
+   [
+    "LUMI",
+    1.29
+   ],
+   [
+    "ĦOBŻ",
+    3.39
+   ]
+  ],
+  "total_label": "TOTAL",
+  "currency": "€",
+  "price_fmt": "dec_dot_prefix"
+ }
+}

@@ -96,7 +96,7 @@ def M(rows):
 DEVICES = {
     'iphone': {
         'size': (1290, 2796), 'dir': 'iPhone 6.9', 'name': 'iPhone 6.9_ - {n}.0.jpg', 'mod': ss,
-        'order': ['scan', 'fridge', 'recipes', 'notify', 'stats', 'habits', 'waste', 'family', 'list', 'budget'],
+        'order': ['scan', 'fridge', 'recipes', 'list', 'notify', 'budget', 'stats', 'habits', 'waste', 'family'],  # din 2026-12-05
         'cx': 645, 'max_w': 1170,
         # (marime titlu, randuri), (marime subtitlu, randuri), masurate pe pozele romanesti
         'layout': {'*': ((104, (219, 348)), (66, (483, 571))),
@@ -137,7 +137,7 @@ DEVICES = {
     },
     'android': {
         'size': (1080, 1920), 'dir': 'Android Phone', 'name': 'Android Phone - {n}.0.jpg', 'mod': sa.ss,
-        'order': ['scan', 'fridge', 'recipes', 'list', 'notify', 'stats', 'budget', 'family', 'habits', 'waste'],
+        'order': ['scan', 'fridge', 'recipes', 'list', 'notify', 'budget', 'stats', 'family', 'habits', 'waste'],  # din 2026-12-05
         'cx': 540, 'max_w': 1000,
         'layout': {'*': ((88, (163, 267)), (56, (376, 448))),
                    'habits': ((72, (157, 261)), (56, (376, 448))),
