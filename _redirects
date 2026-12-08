@@ -5,3 +5,4 @@
 /reset-password            /reset-password.html   200
 /reset-password-failed     /reset-password.html   200
 /invitation/*              /invitation.html       200
+/download                  /app/index.html        200
